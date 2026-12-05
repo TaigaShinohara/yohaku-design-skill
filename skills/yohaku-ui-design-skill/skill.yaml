@@ -1,4 +1,4 @@
-name: "yohaku_design"
+name: "yohaku-ui-design-skill"
 title: "余白デザイン"
 version: "1.1.0"
 description: "余白を主役にした静かな引き算のUI（温グレー地・白い浮き面は主役1つ・色は点だけ・アクセントは黒・階層は文字だけ）を Android／iOS／Flutter／Web に再現する。見た目の言語を指定した設計・実装・リスタイルの依頼で使う。ライト／ダーク対応のトークン（CSS／Compose／Flutter／SwiftUI）とコントラスト検証つき。情報設計・動き・ガラス質感は対象外。"

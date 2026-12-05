@@ -12,4 +12,4 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python3 skills/yohaku_design/scripts/yohaku_tokens.py check
+      - run: python3 skills/yohaku-ui-design-skill/scripts/yohaku_tokens.py check

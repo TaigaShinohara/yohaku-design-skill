@@ -20,7 +20,7 @@ Androidアプリ「予定のこたえ」（見やすさ特化カレンダー）�
 ## 構成
 
 ```
-skills/yohaku_design/
+skills/yohaku-ui-design-skill/
 ├── SKILL.md                      本体（frontmatter つき）
 ├── skill.yaml                    登録情報
 ├── tokens/
@@ -31,13 +31,13 @@ skills/yohaku_design/
 
 ## インストール
 
-`skills/yohaku_design/` フォルダを、利用するエージェントのスキルディレクトリへそのままコピーしてください（`tokens/` と `scripts/` も含めます）。`SKILL.md` 冒頭の frontmatter が登録情報になります。
+`skills/yohaku-ui-design-skill/` フォルダを、利用するエージェントのスキルディレクトリへそのままコピーしてください（`tokens/` と `scripts/` も含めます）。`SKILL.md` 冒頭の frontmatter が登録情報になります。
 
 ## 使い方
 
 対象を指定して依頼します。
 
-> `yohaku_design` を使って、この画面を余白デザインに寄せて。色は点だけにして。
+> `yohaku-ui-design-skill` を使って、この画面を余白デザインに寄せて。色は点だけにして。
 
 > このカレンダー画面、箱と線が多すぎる。余白デザインの5条件で見直して。
 
@@ -48,11 +48,11 @@ skills/yohaku_design/
 トークンを変えるときは `tokens.json` だけを編集し、生成と検証を実行します（Python 3 標準ライブラリのみ）。
 
 ```bash
-python3 skills/yohaku_design/scripts/yohaku_tokens.py generate
+python3 skills/yohaku-ui-design-skill/scripts/yohaku_tokens.py generate
 ```
 
 ```bash
-python3 skills/yohaku_design/scripts/yohaku_tokens.py check
+python3 skills/yohaku-ui-design-skill/scripts/yohaku_tokens.py check
 ```
 
 `check` は CI（GitHub Actions）でも実行されます。

@@ -1,5 +1,5 @@
 ---
-name: yohaku_design
+name: yohaku-ui-design-skill
 description: 余白を主役にした静かな「引き算」のUI（温グレー地・白い浮き面は主役1つ・色は点だけ・アクセントは黒・階層は文字だけ）を Android／iOS／Flutter／Web に再現する。「余白デザインで」「余白多めの静かな見た目に」「色少なめでやさしく」「箱と線が多すぎる」など、見た目の言語を指定した設計・実装・リスタイルの依頼で使う。何を見せるか（情報設計）・動き・ガラス質感は対象外。
 version: 1.1.0
 ---
@@ -138,7 +138,7 @@ version: 1.1.0
 ### 自動（必ず実行）
 
 ```bash
-python3 skills/yohaku_design/scripts/yohaku_tokens.py check
+python3 skills/yohaku-ui-design-skill/scripts/yohaku_tokens.py check
 ```
 
 ライト／ダーク両方で、文字 4.5:1・操作部品の輪郭と点 3:1 を全ペア検証し、生成ファイルが tokens.json と一致していること、本書の色コードが tokens.json に存在することを確認する。失敗したら交付しない。トークンを変えたら `generate` を先に実行する。
